@@ -54,6 +54,15 @@ Build output (`target/`), packages and review screenshots stay out of git.
   deleted from the set once analysed, and never copied off it when they may
   hold sign-in secrets.
 
+## Picture mode names
+
+LG's logs and settings service know a picture mode only by LG's word. On this
+TV `eco` is **LumaTV Vivid**, LumaTV's own preset for LumaTV and menus, kept in
+that slot: not LG's Eco, no energy saving, no fault. `expert2` is RTINGS
+Accurate, `expert1` RTINGS Richer Color. `game`, `hdrGame` and `dolbyHdrGame`
+are LG's Game Optimizer in SDR, HDR and Dolby Vision. Reports and chat use the
+names, never LG's word alone.
+
 The open review of recent work, its method and findings: `docs/REVIEW.md` in
 the lumaglass repo.
 
