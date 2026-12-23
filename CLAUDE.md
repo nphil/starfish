@@ -9,8 +9,9 @@ it, tag, and let the release workflow publish. No approval step.
 
 ## The TV runs what main has
 
-Install on the TV only from a commit that is on `main` and pushed to both
-remotes (`origin` on GitHub, `forge` on git.nateshome.net). Name the
+Install on the TV only from a commit that is on `main` and pushed to the
+owner's forge (`origin`). The Luma repositories live there; GitHub holds
+private backups the forge overwrites, so nothing is pushed to it. Name the
 installed binary hashes in the commit or the handoff. Scratch worktrees are
 for experiments; merge or remove them before the session ends, and never
 leave the only copy of installed code under `/tmp`.
